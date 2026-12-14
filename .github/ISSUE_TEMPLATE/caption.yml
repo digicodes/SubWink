@@ -1,0 +1,39 @@
+name: Caption problem / Altyazı sorunu
+description: Report a missed, incorrect, delayed or clipped subtitle.
+title: "[Caption] "
+body:
+  - type: markdown
+    attributes:
+      value: Use made-up dialogue or text you can share. Remove personal data and keys. / Özel bilgileri ve anahtarları paylaşma.
+  - type: input
+    id: setup
+    attributes:
+      label: SubWink version, Windows version, display scale
+      placeholder: 1.2.0b3, Windows 11, 125%
+    validations:
+      required: true
+  - type: input
+    id: engines
+    attributes:
+      label: Languages, OCR mode, interval and translation engine
+      placeholder: English → Turkish, Motion, 80 ms, Argos
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we reproduce this? / Nasıl tekrarlanıyor?
+      description: Include the number of subtitle lines and when the problem appears.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What did you see? / Ne gördün?
+      placeholder: |
+        Original line:
+        OCR output, if available:
+        Displayed translation:
+        Expected result:
+    validations:
+      required: true
