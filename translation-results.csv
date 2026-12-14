@@ -1,0 +1,661 @@
+﻿Source,Target,Input,English pivot if used,Result
+tr,en,Kapıyı açma.,,Opening the door.
+tr,en,Çantam nerede?,,Where is my bag?
+tr,en,Tren saat 8'de kalkıyor.,,The train is up to 8 hours.
+tr,en,Yardımına ihtiyacım var.,,I need help.
+tr,en,Burada bekle!,,Wait here!
+de,en,Öffne die Tür nicht.,,Do not open the door.
+de,en,Wo ist meine Tasche?,,Where is my bag?
+de,en,Der Zug fährt um 8 Uhr ab.,,The train leaves at 8 a.m.
+de,en,Ich brauche deine Hilfe.,,I need your help.
+de,en,Warte hier!,,Wait here!
+fr,en,N'ouvre pas la porte.,,Don't open the door.
+fr,en,Où est mon sac ?,,Where's my bag?
+fr,en,Le train part à 8 heures.,,The train leaves at 8:00.
+fr,en,J'ai besoin de ton aide.,,I need your help.
+fr,en,Attends ici !,,Wait here!
+es,en,No abras la puerta.,,Don't open the door.
+es,en,¿Dónde está mi bolso?,,Where's my purse?
+es,en,El tren sale a las 8.,,The train leaves at 8: 00.
+es,en,Necesito tu ayuda.,,I need your help.
+es,en,¡Espera aquí!,,Wait here!
+it,en,Non aprire la porta.,,Don't open the door.
+it,en,Dov'è la mia borsa?,,Where's my bag?
+it,en,Il treno parte alle 8.,,The train leaves at 8:00.
+it,en,Ho bisogno del tuo aiuto.,,I need your help.
+it,en,Aspetta qui!,,Wait here!
+pt,en,Não abra a porta.,,Don't open the door.
+pt,en,Onde está minha bolsa?,,Where's my purse?
+pt,en,O trem sai às 8.,,The train leaves at 8.
+pt,en,Preciso da sua ajuda.,,I need your help.
+pt,en,Espere aqui!,,Wait here!
+ru,en,Не открывай дверь.,,Don't open the door.
+ru,en,Где моя сумка?,,Where's my bag?
+ru,en,Поезд отправляется в 8 часов.,,The train leaves at 8:00.
+ru,en,Мне нужна твоя помощь.,,I need your help.
+ru,en,Подожди здесь!,,Wait here!
+ja,en,ドアを開けないで。,,Don’t open the door.
+ja,en,私のバッグはどこですか？,,Where is my bag?
+ja,en,電車は8時に出発します。,,Trains depart at 8am.
+ja,en,あなたの助けが必要です。,,Your help is required.
+ja,en,ここで待って！,,Contact Us
+ko,en,문을 열지 마세요.,,Do not open the door.
+ko,en,내 가방은 어디에 있나요?,,Where is my bag?
+ko,en,기차는 8시에 출발합니다.,,The train departs at 8 o'clock.
+ko,en,당신의 도움이 필요합니다.,,You need your help.
+ko,en,여기서 기다리세요!,,Please wait here!
+zh,en,不要开门。,,Don't open the door.
+zh,en,我的包在哪里？,,Where's my bag?
+zh,en,火车8点出发。,,The train leaves at 8:00.
+zh,en,我需要你的帮助。,,I need your help.
+zh,en,在这里等！,,Wait here!
+ar,en,لا تفتح الباب.,,Don't open the door.
+ar,en,أين حقيبتي؟,,Where's my bag?
+ar,en,يغادر القطار الساعة 8.,,The train leaves at 8.
+ar,en,أحتاج إلى مساعدتك.,,I need your help.
+ar,en,انتظر هنا!,,Wait here!
+en,tr,Do not open the door.,,Kapıyı açmayın.
+en,tr,Where is my bag?,,Çantam nerede?
+en,tr,The train leaves at 8.,,Tren 8.
+en,tr,I need your help.,,Yardımına ihtiyacım var.
+en,tr,Wait here!,,Burada bekleyin!
+de,tr,Öffne die Tür nicht.,Do not open the door.,Kapıyı açmayın.
+de,tr,Wo ist meine Tasche?,Where is my bag?,Çantam nerede?
+de,tr,Der Zug fährt um 8 Uhr ab.,The train leaves at 8 a.m.,Tren 8'de ayrılır.
+de,tr,Ich brauche deine Hilfe.,I need your help.,Yardımına ihtiyacım var.
+de,tr,Warte hier!,Wait here!,Burada bekleyin!
+fr,tr,N'ouvre pas la porte.,Don't open the door.,Kapıyı açmayın.
+fr,tr,Où est mon sac ?,Where's my bag?,Çantam nerede?
+fr,tr,Le train part à 8 heures.,The train leaves at 8:00.,Tren 8:00'da ayrılır.
+fr,tr,J'ai besoin de ton aide.,I need your help.,Yardımına ihtiyacım var.
+fr,tr,Attends ici !,Wait here!,Burada bekleyin!
+es,tr,No abras la puerta.,Don't open the door.,Kapıyı açmayın.
+es,tr,¿Dónde está mi bolso?,Where's my purse?,Benim çantam nerede?
+es,tr,El tren sale a las 8.,The train leaves at 8: 00.,Tren 8'de ayrılır: 00.
+es,tr,Necesito tu ayuda.,I need your help.,Yardımına ihtiyacım var.
+es,tr,¡Espera aquí!,Wait here!,Burada bekleyin!
+it,tr,Non aprire la porta.,Don't open the door.,Kapıyı açmayın.
+it,tr,Dov'è la mia borsa?,Where's my bag?,Çantam nerede?
+it,tr,Il treno parte alle 8.,The train leaves at 8:00.,Tren 8:00'da ayrılır.
+it,tr,Ho bisogno del tuo aiuto.,I need your help.,Yardımına ihtiyacım var.
+it,tr,Aspetta qui!,Wait here!,Burada bekleyin!
+pt,tr,Não abra a porta.,Don't open the door.,Kapıyı açmayın.
+pt,tr,Onde está minha bolsa?,Where's my purse?,Benim çantam nerede?
+pt,tr,O trem sai às 8.,The train leaves at 8.,Tren 8.
+pt,tr,Preciso da sua ajuda.,I need your help.,Yardımına ihtiyacım var.
+pt,tr,Espere aqui!,Wait here!,Burada bekleyin!
+ru,tr,Не открывай дверь.,Don't open the door.,Kapıyı açmayın.
+ru,tr,Где моя сумка?,Where's my bag?,Çantam nerede?
+ru,tr,Поезд отправляется в 8 часов.,The train leaves at 8:00.,Tren 8:00'da ayrılır.
+ru,tr,Мне нужна твоя помощь.,I need your help.,Yardımına ihtiyacım var.
+ru,tr,Подожди здесь!,Wait here!,Burada bekleyin!
+ja,tr,ドアを開けないで。,Don’t open the door.,Kapıyı açmayın.
+ja,tr,私のバッグはどこですか？,Where is my bag?,Çantam nerede?
+ja,tr,電車は8時に出発します。,Trains depart at 8am.,Trenler 8am'da hareket eder.
+ja,tr,あなたの助けが必要です。,Your help is required.,Yardımınız gereklidir.
+ja,tr,ここで待って！,Contact Us,Bize Ulaşın
+ko,tr,문을 열지 마세요.,Do not open the door.,Kapıyı açmayın.
+ko,tr,내 가방은 어디에 있나요?,Where is my bag?,Çantam nerede?
+ko,tr,기차는 8시에 출발합니다.,The train departs at 8 o'clock.,Tren saat 8'de kalkıyor.
+ko,tr,당신의 도움이 필요합니다.,You need your help.,Yardımınıza ihtiyacınız var.
+ko,tr,여기서 기다리세요!,Please wait here!,Lütfen burada bekleyin!
+zh,tr,不要开门。,Don't open the door.,Kapıyı açmayın.
+zh,tr,我的包在哪里？,Where's my bag?,Çantam nerede?
+zh,tr,火车8点出发。,The train leaves at 8:00.,Tren 8:00'da ayrılır.
+zh,tr,我需要你的帮助。,I need your help.,Yardımına ihtiyacım var.
+zh,tr,在这里等！,Wait here!,Burada bekleyin!
+ar,tr,لا تفتح الباب.,Don't open the door.,Kapıyı açmayın.
+ar,tr,أين حقيبتي؟,Where's my bag?,Çantam nerede?
+ar,tr,يغادر القطار الساعة 8.,The train leaves at 8.,Tren 8.
+ar,tr,أحتاج إلى مساعدتك.,I need your help.,Yardımına ihtiyacım var.
+ar,tr,انتظر هنا!,Wait here!,Burada bekleyin!
+en,de,Do not open the door.,,Öffne nicht die Tür.
+en,de,Where is my bag?,,Wo ist meine Tasche?
+en,de,The train leaves at 8.,,Der Zug fährt um 8 Uhr.
+en,de,I need your help.,,Ich brauche deine Hilfe.
+en,de,Wait here!,,Wartet hier!
+tr,de,Kapıyı açma.,Opening the door.,Die Tür öffnen.
+tr,de,Çantam nerede?,Where is my bag?,Wo ist meine Tasche?
+tr,de,Tren saat 8'de kalkıyor.,The train is up to 8 hours.,Der Zug ist bis zu 8 Stunden.
+tr,de,Yardımına ihtiyacım var.,I need help.,Ich brauche Hilfe.
+tr,de,Burada bekle!,Wait here!,Wartet hier!
+fr,de,N'ouvre pas la porte.,Don't open the door.,Öffne nicht die Tür.
+fr,de,Où est mon sac ?,Where's my bag?,Wo ist meine Tasche?
+fr,de,Le train part à 8 heures.,The train leaves at 8:00.,Der Zug fährt um 8:00 Uhr.
+fr,de,J'ai besoin de ton aide.,I need your help.,Ich brauche deine Hilfe.
+fr,de,Attends ici !,Wait here!,Wartet hier!
+es,de,No abras la puerta.,Don't open the door.,Öffne nicht die Tür.
+es,de,¿Dónde está mi bolso?,Where's my purse?,Wo ist meine Handtasche?
+es,de,El tren sale a las 8.,The train leaves at 8: 00.,Der Zug fährt um 8:00 Uhr.
+es,de,Necesito tu ayuda.,I need your help.,Ich brauche deine Hilfe.
+es,de,¡Espera aquí!,Wait here!,Wartet hier!
+it,de,Non aprire la porta.,Don't open the door.,Öffne nicht die Tür.
+it,de,Dov'è la mia borsa?,Where's my bag?,Wo ist meine Tasche?
+it,de,Il treno parte alle 8.,The train leaves at 8:00.,Der Zug fährt um 8:00 Uhr.
+it,de,Ho bisogno del tuo aiuto.,I need your help.,Ich brauche deine Hilfe.
+it,de,Aspetta qui!,Wait here!,Wartet hier!
+pt,de,Não abra a porta.,Don't open the door.,Öffne nicht die Tür.
+pt,de,Onde está minha bolsa?,Where's my purse?,Wo ist meine Handtasche?
+pt,de,O trem sai às 8.,The train leaves at 8.,Der Zug fährt um 8 Uhr.
+pt,de,Preciso da sua ajuda.,I need your help.,Ich brauche deine Hilfe.
+pt,de,Espere aqui!,Wait here!,Wartet hier!
+ru,de,Не открывай дверь.,Don't open the door.,Öffne nicht die Tür.
+ru,de,Где моя сумка?,Where's my bag?,Wo ist meine Tasche?
+ru,de,Поезд отправляется в 8 часов.,The train leaves at 8:00.,Der Zug fährt um 8:00 Uhr.
+ru,de,Мне нужна твоя помощь.,I need your help.,Ich brauche deine Hilfe.
+ru,de,Подожди здесь!,Wait here!,Wartet hier!
+ja,de,ドアを開けないで。,Don’t open the door.,Öffne nicht die Tür.
+ja,de,私のバッグはどこですか？,Where is my bag?,Wo ist meine Tasche?
+ja,de,電車は8時に出発します。,Trains depart at 8am.,Die Züge fahren um 8 Uhr.
+ja,de,あなたの助けが必要です。,Your help is required.,Ihre Hilfe ist erforderlich.
+ja,de,ここで待って！,Contact Us,Kontaktieren Sie uns
+ko,de,문을 열지 마세요.,Do not open the door.,Öffne nicht die Tür.
+ko,de,내 가방은 어디에 있나요?,Where is my bag?,Wo ist meine Tasche?
+ko,de,기차는 8시에 출발합니다.,The train departs at 8 o'clock.,Der Zug fährt um 8 Uhr ab.
+ko,de,당신의 도움이 필요합니다.,You need your help.,Sie brauchen Ihre Hilfe.
+ko,de,여기서 기다리세요!,Please wait here!,Bitte warten Sie hier!
+zh,de,不要开门。,Don't open the door.,Öffne nicht die Tür.
+zh,de,我的包在哪里？,Where's my bag?,Wo ist meine Tasche?
+zh,de,火车8点出发。,The train leaves at 8:00.,Der Zug fährt um 8:00 Uhr.
+zh,de,我需要你的帮助。,I need your help.,Ich brauche deine Hilfe.
+zh,de,在这里等！,Wait here!,Wartet hier!
+ar,de,لا تفتح الباب.,Don't open the door.,Öffne nicht die Tür.
+ar,de,أين حقيبتي؟,Where's my bag?,Wo ist meine Tasche?
+ar,de,يغادر القطار الساعة 8.,The train leaves at 8.,Der Zug fährt um 8 Uhr.
+ar,de,أحتاج إلى مساعدتك.,I need your help.,Ich brauche deine Hilfe.
+ar,de,انتظر هنا!,Wait here!,Wartet hier!
+en,fr,Do not open the door.,,N'ouvrez pas la porte.
+en,fr,Where is my bag?,,Où est mon sac ?
+en,fr,The train leaves at 8.,,Le train part à 8 h.
+en,fr,I need your help.,,J'ai besoin de ton aide.
+en,fr,Wait here!,,Attendez ici !
+tr,fr,Kapıyı açma.,Opening the door.,Ouvre la porte.
+tr,fr,Çantam nerede?,Where is my bag?,Où est mon sac ?
+tr,fr,Tren saat 8'de kalkıyor.,The train is up to 8 hours.,Le train dure jusqu'à 8 heures.
+tr,fr,Yardımına ihtiyacım var.,I need help.,J'ai besoin d'aide.
+tr,fr,Burada bekle!,Wait here!,Attendez ici !
+de,fr,Öffne die Tür nicht.,Do not open the door.,N'ouvrez pas la porte.
+de,fr,Wo ist meine Tasche?,Where is my bag?,Où est mon sac ?
+de,fr,Der Zug fährt um 8 Uhr ab.,The train leaves at 8 a.m.,Le train part à 8 heures.
+de,fr,Ich brauche deine Hilfe.,I need your help.,J'ai besoin de ton aide.
+de,fr,Warte hier!,Wait here!,Attendez ici !
+es,fr,No abras la puerta.,Don't open the door.,N'ouvre pas la porte.
+es,fr,¿Dónde está mi bolso?,Where's my purse?,Où est mon sac ?
+es,fr,El tren sale a las 8.,The train leaves at 8: 00.,Le train part à 8 h 00.
+es,fr,Necesito tu ayuda.,I need your help.,J'ai besoin de ton aide.
+es,fr,¡Espera aquí!,Wait here!,Attendez ici !
+it,fr,Non aprire la porta.,Don't open the door.,N'ouvre pas la porte.
+it,fr,Dov'è la mia borsa?,Where's my bag?,Où est mon sac ?
+it,fr,Il treno parte alle 8.,The train leaves at 8:00.,Le train part à 8h.
+it,fr,Ho bisogno del tuo aiuto.,I need your help.,J'ai besoin de ton aide.
+it,fr,Aspetta qui!,Wait here!,Attendez ici !
+pt,fr,Não abra a porta.,Don't open the door.,N'ouvre pas la porte.
+pt,fr,Onde está minha bolsa?,Where's my purse?,Où est mon sac ?
+pt,fr,O trem sai às 8.,The train leaves at 8.,Le train part à 8 h.
+pt,fr,Preciso da sua ajuda.,I need your help.,J'ai besoin de ton aide.
+pt,fr,Espere aqui!,Wait here!,Attendez ici !
+ru,fr,Не открывай дверь.,Don't open the door.,N'ouvre pas la porte.
+ru,fr,Где моя сумка?,Where's my bag?,Où est mon sac ?
+ru,fr,Поезд отправляется в 8 часов.,The train leaves at 8:00.,Le train part à 8h.
+ru,fr,Мне нужна твоя помощь.,I need your help.,J'ai besoin de ton aide.
+ru,fr,Подожди здесь!,Wait here!,Attendez ici !
+ja,fr,ドアを開けないで。,Don’t open the door.,N'ouvre pas la porte.
+ja,fr,私のバッグはどこですか？,Where is my bag?,Où est mon sac ?
+ja,fr,電車は8時に出発します。,Trains depart at 8am.,Les trains partent à 8h.
+ja,fr,あなたの助けが必要です。,Your help is required.,Votre aide est nécessaire.
+ja,fr,ここで待って！,Contact Us,Contactez-nous
+ko,fr,문을 열지 마세요.,Do not open the door.,N'ouvrez pas la porte.
+ko,fr,내 가방은 어디에 있나요?,Where is my bag?,Où est mon sac ?
+ko,fr,기차는 8시에 출발합니다.,The train departs at 8 o'clock.,Le train part à 8 heures.
+ko,fr,당신의 도움이 필요합니다.,You need your help.,Vous avez besoin de votre aide.
+ko,fr,여기서 기다리세요!,Please wait here!,Attendez ici !
+zh,fr,不要开门。,Don't open the door.,N'ouvre pas la porte.
+zh,fr,我的包在哪里？,Where's my bag?,Où est mon sac ?
+zh,fr,火车8点出发。,The train leaves at 8:00.,Le train part à 8h.
+zh,fr,我需要你的帮助。,I need your help.,J'ai besoin de ton aide.
+zh,fr,在这里等！,Wait here!,Attendez ici !
+ar,fr,لا تفتح الباب.,Don't open the door.,N'ouvre pas la porte.
+ar,fr,أين حقيبتي؟,Where's my bag?,Où est mon sac ?
+ar,fr,يغادر القطار الساعة 8.,The train leaves at 8.,Le train part à 8 h.
+ar,fr,أحتاج إلى مساعدتك.,I need your help.,J'ai besoin de ton aide.
+ar,fr,انتظر هنا!,Wait here!,Attendez ici !
+en,es,Do not open the door.,,No abras la puerta.
+en,es,Where is my bag?,,¿Dónde está mi bolso?
+en,es,The train leaves at 8.,,El tren sale a las 8.
+en,es,I need your help.,,Necesito tu ayuda.
+en,es,Wait here!,,¡Espera aquí!
+tr,es,Kapıyı açma.,Opening the door.,Abre la puerta.
+tr,es,Çantam nerede?,Where is my bag?,¿Dónde está mi bolso?
+tr,es,Tren saat 8'de kalkıyor.,The train is up to 8 hours.,El tren es de hasta 8 horas.
+tr,es,Yardımına ihtiyacım var.,I need help.,Necesito ayuda.
+tr,es,Burada bekle!,Wait here!,¡Espera aquí!
+de,es,Öffne die Tür nicht.,Do not open the door.,No abras la puerta.
+de,es,Wo ist meine Tasche?,Where is my bag?,¿Dónde está mi bolso?
+de,es,Der Zug fährt um 8 Uhr ab.,The train leaves at 8 a.m.,El tren sale a las 8 a.m.
+de,es,Ich brauche deine Hilfe.,I need your help.,Necesito tu ayuda.
+de,es,Warte hier!,Wait here!,¡Espera aquí!
+fr,es,N'ouvre pas la porte.,Don't open the door.,No abras la puerta.
+fr,es,Où est mon sac ?,Where's my bag?,¿Dónde está mi bolso?
+fr,es,Le train part à 8 heures.,The train leaves at 8:00.,El tren sale a las 8:00.
+fr,es,J'ai besoin de ton aide.,I need your help.,Necesito tu ayuda.
+fr,es,Attends ici !,Wait here!,¡Espera aquí!
+it,es,Non aprire la porta.,Don't open the door.,No abras la puerta.
+it,es,Dov'è la mia borsa?,Where's my bag?,¿Dónde está mi bolso?
+it,es,Il treno parte alle 8.,The train leaves at 8:00.,El tren sale a las 8:00.
+it,es,Ho bisogno del tuo aiuto.,I need your help.,Necesito tu ayuda.
+it,es,Aspetta qui!,Wait here!,¡Espera aquí!
+pt,es,Não abra a porta.,Don't open the door.,No abras la puerta.
+pt,es,Onde está minha bolsa?,Where's my purse?,¿Dónde está mi bolso?
+pt,es,O trem sai às 8.,The train leaves at 8.,El tren sale a las 8.
+pt,es,Preciso da sua ajuda.,I need your help.,Necesito tu ayuda.
+pt,es,Espere aqui!,Wait here!,¡Espera aquí!
+ru,es,Не открывай дверь.,Don't open the door.,No abras la puerta.
+ru,es,Где моя сумка?,Where's my bag?,¿Dónde está mi bolso?
+ru,es,Поезд отправляется в 8 часов.,The train leaves at 8:00.,El tren sale a las 8:00.
+ru,es,Мне нужна твоя помощь.,I need your help.,Necesito tu ayuda.
+ru,es,Подожди здесь!,Wait here!,¡Espera aquí!
+ja,es,ドアを開けないで。,Don’t open the door.,No abras la puerta.
+ja,es,私のバッグはどこですか？,Where is my bag?,¿Dónde está mi bolso?
+ja,es,電車は8時に出発します。,Trains depart at 8am.,Los trenes salen a las 8 de la mañana.
+ja,es,あなたの助けが必要です。,Your help is required.,Su ayuda es necesaria.
+ja,es,ここで待って！,Contact Us,Contáctenos
+ko,es,문을 열지 마세요.,Do not open the door.,No abras la puerta.
+ko,es,내 가방은 어디에 있나요?,Where is my bag?,¿Dónde está mi bolso?
+ko,es,기차는 8시에 출발합니다.,The train departs at 8 o'clock.,El tren sale a las 8 en punto.
+ko,es,당신의 도움이 필요합니다.,You need your help.,Necesitas tu ayuda.
+ko,es,여기서 기다리세요!,Please wait here!,"¡Por favor, espere aquí!"
+zh,es,不要开门。,Don't open the door.,No abras la puerta.
+zh,es,我的包在哪里？,Where's my bag?,¿Dónde está mi bolso?
+zh,es,火车8点出发。,The train leaves at 8:00.,El tren sale a las 8:00.
+zh,es,我需要你的帮助。,I need your help.,Necesito tu ayuda.
+zh,es,在这里等！,Wait here!,¡Espera aquí!
+ar,es,لا تفتح الباب.,Don't open the door.,No abras la puerta.
+ar,es,أين حقيبتي؟,Where's my bag?,¿Dónde está mi bolso?
+ar,es,يغادر القطار الساعة 8.,The train leaves at 8.,El tren sale a las 8.
+ar,es,أحتاج إلى مساعدتك.,I need your help.,Necesito tu ayuda.
+ar,es,انتظر هنا!,Wait here!,¡Espera aquí!
+en,it,Do not open the door.,,Non aprire la porta.
+en,it,Where is my bag?,,Dov'è la mia borsa?
+en,it,The train leaves at 8.,,Il treno parte alle 8.
+en,it,I need your help.,,Ho bisogno del tuo aiuto.
+en,it,Wait here!,,Aspetta qui!
+tr,it,Kapıyı açma.,Opening the door.,Apri la porta.
+tr,it,Çantam nerede?,Where is my bag?,Dov'è la mia borsa?
+tr,it,Tren saat 8'de kalkıyor.,The train is up to 8 hours.,Il treno è fino a 8 ore.
+tr,it,Yardımına ihtiyacım var.,I need help.,Ho bisogno di aiuto.
+tr,it,Burada bekle!,Wait here!,Aspetta qui!
+de,it,Öffne die Tür nicht.,Do not open the door.,Non aprire la porta.
+de,it,Wo ist meine Tasche?,Where is my bag?,Dov'è la mia borsa?
+de,it,Der Zug fährt um 8 Uhr ab.,The train leaves at 8 a.m.,Il treno parte alle 8.
+de,it,Ich brauche deine Hilfe.,I need your help.,Ho bisogno del tuo aiuto.
+de,it,Warte hier!,Wait here!,Aspetta qui!
+fr,it,N'ouvre pas la porte.,Don't open the door.,Non aprire la porta.
+fr,it,Où est mon sac ?,Where's my bag?,Dov'è la mia borsa?
+fr,it,Le train part à 8 heures.,The train leaves at 8:00.,Il treno parte alle 8.
+fr,it,J'ai besoin de ton aide.,I need your help.,Ho bisogno del tuo aiuto.
+fr,it,Attends ici !,Wait here!,Aspetta qui!
+es,it,No abras la puerta.,Don't open the door.,Non aprire la porta.
+es,it,¿Dónde está mi bolso?,Where's my purse?,Dov'è la mia borsa?
+es,it,El tren sale a las 8.,The train leaves at 8: 00.,Il treno parte alle 8: 00.
+es,it,Necesito tu ayuda.,I need your help.,Ho bisogno del tuo aiuto.
+es,it,¡Espera aquí!,Wait here!,Aspetta qui!
+pt,it,Não abra a porta.,Don't open the door.,Non aprire la porta.
+pt,it,Onde está minha bolsa?,Where's my purse?,Dov'è la mia borsa?
+pt,it,O trem sai às 8.,The train leaves at 8.,Il treno parte alle 8.
+pt,it,Preciso da sua ajuda.,I need your help.,Ho bisogno del tuo aiuto.
+pt,it,Espere aqui!,Wait here!,Aspetta qui!
+ru,it,Не открывай дверь.,Don't open the door.,Non aprire la porta.
+ru,it,Где моя сумка?,Where's my bag?,Dov'è la mia borsa?
+ru,it,Поезд отправляется в 8 часов.,The train leaves at 8:00.,Il treno parte alle 8.
+ru,it,Мне нужна твоя помощь.,I need your help.,Ho bisogno del tuo aiuto.
+ru,it,Подожди здесь!,Wait here!,Aspetta qui!
+ja,it,ドアを開けないで。,Don’t open the door.,Non aprire la porta.
+ja,it,私のバッグはどこですか？,Where is my bag?,Dov'è la mia borsa?
+ja,it,電車は8時に出発します。,Trains depart at 8am.,I treni partono alle 8.
+ja,it,あなたの助けが必要です。,Your help is required.,Il vostro aiuto è richiesto.
+ja,it,ここで待って！,Contact Us,Contattaci
+ko,it,문을 열지 마세요.,Do not open the door.,Non aprire la porta.
+ko,it,내 가방은 어디에 있나요?,Where is my bag?,Dov'è la mia borsa?
+ko,it,기차는 8시에 출발합니다.,The train departs at 8 o'clock.,Il treno parte alle 8.
+ko,it,당신의 도움이 필요합니다.,You need your help.,Hai bisogno del tuo aiuto.
+ko,it,여기서 기다리세요!,Please wait here!,"Ti prego, aspetta qui!"
+zh,it,不要开门。,Don't open the door.,Non aprire la porta.
+zh,it,我的包在哪里？,Where's my bag?,Dov'è la mia borsa?
+zh,it,火车8点出发。,The train leaves at 8:00.,Il treno parte alle 8.
+zh,it,我需要你的帮助。,I need your help.,Ho bisogno del tuo aiuto.
+zh,it,在这里等！,Wait here!,Aspetta qui!
+ar,it,لا تفتح الباب.,Don't open the door.,Non aprire la porta.
+ar,it,أين حقيبتي؟,Where's my bag?,Dov'è la mia borsa?
+ar,it,يغادر القطار الساعة 8.,The train leaves at 8.,Il treno parte alle 8.
+ar,it,أحتاج إلى مساعدتك.,I need your help.,Ho bisogno del tuo aiuto.
+ar,it,انتظر هنا!,Wait here!,Aspetta qui!
+en,pt,Do not open the door.,,Não abras a porta.
+en,pt,Where is my bag?,,Onde está a minha mala?
+en,pt,The train leaves at 8.,,O comboio parte às 8h.
+en,pt,I need your help.,,Preciso da tua ajuda.
+en,pt,Wait here!,,Espera aqui!
+tr,pt,Kapıyı açma.,Opening the door.,A abrir a porta.
+tr,pt,Çantam nerede?,Where is my bag?,Onde está a minha mala?
+tr,pt,Tren saat 8'de kalkıyor.,The train is up to 8 hours.,O comboio está a 8 horas.
+tr,pt,Yardımına ihtiyacım var.,I need help.,Preciso de ajuda.
+tr,pt,Burada bekle!,Wait here!,Espera aqui!
+de,pt,Öffne die Tür nicht.,Do not open the door.,Não abras a porta.
+de,pt,Wo ist meine Tasche?,Where is my bag?,Onde está a minha mala?
+de,pt,Der Zug fährt um 8 Uhr ab.,The train leaves at 8 a.m.,O comboio parte às 8h.
+de,pt,Ich brauche deine Hilfe.,I need your help.,Preciso da tua ajuda.
+de,pt,Warte hier!,Wait here!,Espera aqui!
+fr,pt,N'ouvre pas la porte.,Don't open the door.,Não abras a porta.
+fr,pt,Où est mon sac ?,Where's my bag?,Onde está a minha mala?
+fr,pt,Le train part à 8 heures.,The train leaves at 8:00.,O comboio parte às 20h.
+fr,pt,J'ai besoin de ton aide.,I need your help.,Preciso da tua ajuda.
+fr,pt,Attends ici !,Wait here!,Espera aqui!
+es,pt,No abras la puerta.,Don't open the door.,Não abras a porta.
+es,pt,¿Dónde está mi bolso?,Where's my purse?,Onde está a minha mala?
+es,pt,El tren sale a las 8.,The train leaves at 8: 00.,O comboio parte às 20h00.
+es,pt,Necesito tu ayuda.,I need your help.,Preciso da tua ajuda.
+es,pt,¡Espera aquí!,Wait here!,Espera aqui!
+it,pt,Non aprire la porta.,Don't open the door.,Não abras a porta.
+it,pt,Dov'è la mia borsa?,Where's my bag?,Onde está a minha mala?
+it,pt,Il treno parte alle 8.,The train leaves at 8:00.,O comboio parte às 20h.
+it,pt,Ho bisogno del tuo aiuto.,I need your help.,Preciso da tua ajuda.
+it,pt,Aspetta qui!,Wait here!,Espera aqui!
+ru,pt,Не открывай дверь.,Don't open the door.,Não abras a porta.
+ru,pt,Где моя сумка?,Where's my bag?,Onde está a minha mala?
+ru,pt,Поезд отправляется в 8 часов.,The train leaves at 8:00.,O comboio parte às 20h.
+ru,pt,Мне нужна твоя помощь.,I need your help.,Preciso da tua ajuda.
+ru,pt,Подожди здесь!,Wait here!,Espera aqui!
+ja,pt,ドアを開けないで。,Don’t open the door.,Não abras a porta.
+ja,pt,私のバッグはどこですか？,Where is my bag?,Onde está a minha mala?
+ja,pt,電車は8時に出発します。,Trains depart at 8am.,Os comboios partem às 8h.
+ja,pt,あなたの助けが必要です。,Your help is required.,A sua ajuda é necessária.
+ja,pt,ここで待って！,Contact Us,Contacte-nos
+ko,pt,문을 열지 마세요.,Do not open the door.,Não abras a porta.
+ko,pt,내 가방은 어디에 있나요?,Where is my bag?,Onde está a minha mala?
+ko,pt,기차는 8시에 출발합니다.,The train departs at 8 o'clock.,O comboio parte às 8 horas.
+ko,pt,당신의 도움이 필요합니다.,You need your help.,Precisas da tua ajuda.
+ko,pt,여기서 기다리세요!,Please wait here!,"Por favor, espere aqui!"
+zh,pt,不要开门。,Don't open the door.,Não abras a porta.
+zh,pt,我的包在哪里？,Where's my bag?,Onde está a minha mala?
+zh,pt,火车8点出发。,The train leaves at 8:00.,O comboio parte às 20h.
+zh,pt,我需要你的帮助。,I need your help.,Preciso da tua ajuda.
+zh,pt,在这里等！,Wait here!,Espera aqui!
+ar,pt,لا تفتح الباب.,Don't open the door.,Não abras a porta.
+ar,pt,أين حقيبتي؟,Where's my bag?,Onde está a minha mala?
+ar,pt,يغادر القطار الساعة 8.,The train leaves at 8.,O comboio parte às 8h.
+ar,pt,أحتاج إلى مساعدتك.,I need your help.,Preciso da tua ajuda.
+ar,pt,انتظر هنا!,Wait here!,Espera aqui!
+en,ru,Do not open the door.,,Не открывайте дверь.
+en,ru,Where is my bag?,,Где моя сумка?
+en,ru,The train leaves at 8.,,Поезд отправляется в 8.
+en,ru,I need your help.,,Мне нужна твоя помощь.
+en,ru,Wait here!,,Подожди здесь!
+tr,ru,Kapıyı açma.,Opening the door.,Открой дверь.
+tr,ru,Çantam nerede?,Where is my bag?,Где моя сумка?
+tr,ru,Tren saat 8'de kalkıyor.,The train is up to 8 hours.,Поезд ходит до 8 часов.
+tr,ru,Yardımına ihtiyacım var.,I need help.,Мне нужна помощь.
+tr,ru,Burada bekle!,Wait here!,Подожди здесь!
+de,ru,Öffne die Tür nicht.,Do not open the door.,Не открывайте дверь.
+de,ru,Wo ist meine Tasche?,Where is my bag?,Где моя сумка?
+de,ru,Der Zug fährt um 8 Uhr ab.,The train leaves at 8 a.m.,Поезд отправляется в 8 утра.
+de,ru,Ich brauche deine Hilfe.,I need your help.,Мне нужна твоя помощь.
+de,ru,Warte hier!,Wait here!,Подожди здесь!
+fr,ru,N'ouvre pas la porte.,Don't open the door.,Не открывай дверь.
+fr,ru,Où est mon sac ?,Where's my bag?,Где моя сумка?
+fr,ru,Le train part à 8 heures.,The train leaves at 8:00.,Поезд отправляется в 8:00.
+fr,ru,J'ai besoin de ton aide.,I need your help.,Мне нужна твоя помощь.
+fr,ru,Attends ici !,Wait here!,Подожди здесь!
+es,ru,No abras la puerta.,Don't open the door.,Не открывай дверь.
+es,ru,¿Dónde está mi bolso?,Where's my purse?,Где моя сумочка?
+es,ru,El tren sale a las 8.,The train leaves at 8: 00.,Поезд отправляется в 8:00.
+es,ru,Necesito tu ayuda.,I need your help.,Мне нужна твоя помощь.
+es,ru,¡Espera aquí!,Wait here!,Подожди здесь!
+it,ru,Non aprire la porta.,Don't open the door.,Не открывай дверь.
+it,ru,Dov'è la mia borsa?,Where's my bag?,Где моя сумка?
+it,ru,Il treno parte alle 8.,The train leaves at 8:00.,Поезд отправляется в 8:00.
+it,ru,Ho bisogno del tuo aiuto.,I need your help.,Мне нужна твоя помощь.
+it,ru,Aspetta qui!,Wait here!,Подожди здесь!
+pt,ru,Não abra a porta.,Don't open the door.,Не открывай дверь.
+pt,ru,Onde está minha bolsa?,Where's my purse?,Где моя сумочка?
+pt,ru,O trem sai às 8.,The train leaves at 8.,Поезд отправляется в 8.
+pt,ru,Preciso da sua ajuda.,I need your help.,Мне нужна твоя помощь.
+pt,ru,Espere aqui!,Wait here!,Подожди здесь!
+ja,ru,ドアを開けないで。,Don’t open the door.,Не открывай дверь.
+ja,ru,私のバッグはどこですか？,Where is my bag?,Где моя сумка?
+ja,ru,電車は8時に出発します。,Trains depart at 8am.,Поезда отправляются в 8 утра.
+ja,ru,あなたの助けが必要です。,Your help is required.,Ваша помощь необходима.
+ja,ru,ここで待って！,Contact Us,Свяжитесь с нами
+ko,ru,문을 열지 마세요.,Do not open the door.,Не открывайте дверь.
+ko,ru,내 가방은 어디에 있나요?,Where is my bag?,Где моя сумка?
+ko,ru,기차는 8시에 출발합니다.,The train departs at 8 o'clock.,Поезд отправляется в 8 часов.
+ko,ru,당신의 도움이 필요합니다.,You need your help.,Тебе нужна помощь.
+ko,ru,여기서 기다리세요!,Please wait here!,"Пожалуйста, подождите здесь!"
+zh,ru,不要开门。,Don't open the door.,Не открывай дверь.
+zh,ru,我的包在哪里？,Where's my bag?,Где моя сумка?
+zh,ru,火车8点出发。,The train leaves at 8:00.,Поезд отправляется в 8:00.
+zh,ru,我需要你的帮助。,I need your help.,Мне нужна твоя помощь.
+zh,ru,在这里等！,Wait here!,Подожди здесь!
+ar,ru,لا تفتح الباب.,Don't open the door.,Не открывай дверь.
+ar,ru,أين حقيبتي؟,Where's my bag?,Где моя сумка?
+ar,ru,يغادر القطار الساعة 8.,The train leaves at 8.,Поезд отправляется в 8.
+ar,ru,أحتاج إلى مساعدتك.,I need your help.,Мне нужна твоя помощь.
+ar,ru,انتظر هنا!,Wait here!,Подожди здесь!
+en,ja,Do not open the door.,,ドアを開けない。
+en,ja,Where is my bag?,,荷物はどこにありますか?
+en,ja,The train leaves at 8.,,列車は8で出発します。
+en,ja,I need your help.,,助けが必要です。
+en,ja,Wait here!,,お待ち合わせ
+tr,ja,Kapıyı açma.,Opening the door.,ドアを開けて下さい。
+tr,ja,Çantam nerede?,Where is my bag?,荷物はどこにありますか?
+tr,ja,Tren saat 8'de kalkıyor.,The train is up to 8 hours.,電車は8時間です。
+tr,ja,Yardımına ihtiyacım var.,I need help.,助けが必要です。
+tr,ja,Burada bekle!,Wait here!,お待ち合わせ
+de,ja,Öffne die Tür nicht.,Do not open the door.,ドアを開けない。
+de,ja,Wo ist meine Tasche?,Where is my bag?,荷物はどこにありますか?
+de,ja,Der Zug fährt um 8 Uhr ab.,The train leaves at 8 a.m.,電車は8時です。
+de,ja,Ich brauche deine Hilfe.,I need your help.,助けが必要です。
+de,ja,Warte hier!,Wait here!,お待ち合わせ
+fr,ja,N'ouvre pas la porte.,Don't open the door.,ドアを開けない。
+fr,ja,Où est mon sac ?,Where's my bag?,荷物はどこにありますか?
+fr,ja,Le train part à 8 heures.,The train leaves at 8:00.,電車は8:00に出発します。
+fr,ja,J'ai besoin de ton aide.,I need your help.,助けが必要です。
+fr,ja,Attends ici !,Wait here!,お待ち合わせ
+es,ja,No abras la puerta.,Don't open the door.,ドアを開けない。
+es,ja,¿Dónde está mi bolso?,Where's my purse?,どこで財布を売るの?
+es,ja,El tren sale a las 8.,The train leaves at 8: 00.,列車は8:00に出発します。
+es,ja,Necesito tu ayuda.,I need your help.,助けが必要です。
+es,ja,¡Espera aquí!,Wait here!,お待ち合わせ
+it,ja,Non aprire la porta.,Don't open the door.,ドアを開けない。
+it,ja,Dov'è la mia borsa?,Where's my bag?,荷物はどこにありますか?
+it,ja,Il treno parte alle 8.,The train leaves at 8:00.,電車は8:00に出発します。
+it,ja,Ho bisogno del tuo aiuto.,I need your help.,助けが必要です。
+it,ja,Aspetta qui!,Wait here!,お待ち合わせ
+pt,ja,Não abra a porta.,Don't open the door.,ドアを開けない。
+pt,ja,Onde está minha bolsa?,Where's my purse?,どこで財布を売るの?
+pt,ja,O trem sai às 8.,The train leaves at 8.,列車は8で出発します。
+pt,ja,Preciso da sua ajuda.,I need your help.,助けが必要です。
+pt,ja,Espere aqui!,Wait here!,お待ち合わせ
+ru,ja,Не открывай дверь.,Don't open the door.,ドアを開けない。
+ru,ja,Где моя сумка?,Where's my bag?,荷物はどこにありますか?
+ru,ja,Поезд отправляется в 8 часов.,The train leaves at 8:00.,電車は8:00に出発します。
+ru,ja,Мне нужна твоя помощь.,I need your help.,助けが必要です。
+ru,ja,Подожди здесь!,Wait here!,お待ち合わせ
+ko,ja,문을 열지 마세요.,Do not open the door.,ドアを開けない。
+ko,ja,내 가방은 어디에 있나요?,Where is my bag?,荷物はどこにありますか?
+ko,ja,기차는 8시에 출발합니다.,The train departs at 8 o'clock.,電車は8時位置に出発します。
+ko,ja,당신의 도움이 필요합니다.,You need your help.,助けが必要です。
+ko,ja,여기서 기다리세요!,Please wait here!,お待ちください。
+zh,ja,不要开门。,Don't open the door.,ドアを開けない。
+zh,ja,我的包在哪里？,Where's my bag?,荷物はどこにありますか?
+zh,ja,火车8点出发。,The train leaves at 8:00.,電車は8:00に出発します。
+zh,ja,我需要你的帮助。,I need your help.,助けが必要です。
+zh,ja,在这里等！,Wait here!,お待ち合わせ
+ar,ja,لا تفتح الباب.,Don't open the door.,ドアを開けない。
+ar,ja,أين حقيبتي؟,Where's my bag?,荷物はどこにありますか?
+ar,ja,يغادر القطار الساعة 8.,The train leaves at 8.,列車は8で出発します。
+ar,ja,أحتاج إلى مساعدتك.,I need your help.,助けが必要です。
+ar,ja,انتظر هنا!,Wait here!,お待ち合わせ
+en,ko,Do not open the door.,,문을 열지 마십시오.
+en,ko,Where is my bag?,,내 가방은 어디에 있습니까?
+en,ko,The train leaves at 8.,,기차는 8에 나뉩니다.
+en,ko,I need your help.,,나는 당신의 도움을 필요로 합니다.
+en,ko,Wait here!,,의 위치
+tr,ko,Kapıyı açma.,Opening the door.,문 열기.
+tr,ko,Çantam nerede?,Where is my bag?,내 가방은 어디에 있습니까?
+tr,ko,Tren saat 8'de kalkıyor.,The train is up to 8 hours.,기차는 8 시간까지입니다.
+tr,ko,Yardımına ihtiyacım var.,I need help.,나는 도움이 필요.
+tr,ko,Burada bekle!,Wait here!,의 위치
+de,ko,Öffne die Tür nicht.,Do not open the door.,문을 열지 마십시오.
+de,ko,Wo ist meine Tasche?,Where is my bag?,내 가방은 어디에 있습니까?
+de,ko,Der Zug fährt um 8 Uhr ab.,The train leaves at 8 a.m.,기차는 8 오전에 나뭇잎.
+de,ko,Ich brauche deine Hilfe.,I need your help.,나는 당신의 도움을 필요로 합니다.
+de,ko,Warte hier!,Wait here!,의 위치
+fr,ko,N'ouvre pas la porte.,Don't open the door.,문을 열지 마십시오.
+fr,ko,Où est mon sac ?,Where's my bag?,내 가방은 어디에 있습니까?
+fr,ko,Le train part à 8 heures.,The train leaves at 8:00.,8:00에서 기차가 나옵니다.
+fr,ko,J'ai besoin de ton aide.,I need your help.,나는 당신의 도움을 필요로 합니다.
+fr,ko,Attends ici !,Wait here!,의 위치
+es,ko,No abras la puerta.,Don't open the door.,문을 열지 마십시오.
+es,ko,¿Dónde está mi bolso?,Where's my purse?,내 지갑은 어디에 있습니까?
+es,ko,El tren sale a las 8.,The train leaves at 8: 00.,기차는 8 : 00에 나뭇잎.
+es,ko,Necesito tu ayuda.,I need your help.,나는 당신의 도움을 필요로 합니다.
+es,ko,¡Espera aquí!,Wait here!,의 위치
+it,ko,Non aprire la porta.,Don't open the door.,문을 열지 마십시오.
+it,ko,Dov'è la mia borsa?,Where's my bag?,내 가방은 어디에 있습니까?
+it,ko,Il treno parte alle 8.,The train leaves at 8:00.,8:00에서 기차가 나옵니다.
+it,ko,Ho bisogno del tuo aiuto.,I need your help.,나는 당신의 도움을 필요로 합니다.
+it,ko,Aspetta qui!,Wait here!,의 위치
+pt,ko,Não abra a porta.,Don't open the door.,문을 열지 마십시오.
+pt,ko,Onde está minha bolsa?,Where's my purse?,내 지갑은 어디에 있습니까?
+pt,ko,O trem sai às 8.,The train leaves at 8.,기차는 8에 나뉩니다.
+pt,ko,Preciso da sua ajuda.,I need your help.,나는 당신의 도움을 필요로 합니다.
+pt,ko,Espere aqui!,Wait here!,의 위치
+ru,ko,Не открывай дверь.,Don't open the door.,문을 열지 마십시오.
+ru,ko,Где моя сумка?,Where's my bag?,내 가방은 어디에 있습니까?
+ru,ko,Поезд отправляется в 8 часов.,The train leaves at 8:00.,8:00에서 기차가 나옵니다.
+ru,ko,Мне нужна твоя помощь.,I need your help.,나는 당신의 도움을 필요로 합니다.
+ru,ko,Подожди здесь!,Wait here!,의 위치
+ja,ko,ドアを開けないで。,Don’t open the door.,문을 열지 마십시오.
+ja,ko,私のバッグはどこですか？,Where is my bag?,내 가방은 어디에 있습니까?
+ja,ko,電車は8時に出発します。,Trains depart at 8am.,8시에서 출발합니다.
+ja,ko,あなたの助けが必要です。,Your help is required.,당신의 도움은 요구됩니다.
+ja,ko,ここで待って！,Contact Us,제품 정보
+zh,ko,不要开门。,Don't open the door.,문을 열지 마십시오.
+zh,ko,我的包在哪里？,Where's my bag?,내 가방은 어디에 있습니까?
+zh,ko,火车8点出发。,The train leaves at 8:00.,8:00에서 기차가 나옵니다.
+zh,ko,我需要你的帮助。,I need your help.,나는 당신의 도움을 필요로 합니다.
+zh,ko,在这里等！,Wait here!,의 위치
+ar,ko,لا تفتح الباب.,Don't open the door.,문을 열지 마십시오.
+ar,ko,أين حقيبتي؟,Where's my bag?,내 가방은 어디에 있습니까?
+ar,ko,يغادر القطار الساعة 8.,The train leaves at 8.,기차는 8에 나뉩니다.
+ar,ko,أحتاج إلى مساعدتك.,I need your help.,나는 당신의 도움을 필요로 합니다.
+ar,ko,انتظر هنا!,Wait here!,의 위치
+en,zh,Do not open the door.,,别开门
+en,zh,Where is my bag?,,我的包呢? 包呢? 包里有东西
+en,zh,The train leaves at 8.,,火车8点出发
+en,zh,I need your help.,,我需要你的帮助。
+en,zh,Wait here!,,在这里等着!
+tr,zh,Kapıyı açma.,Opening the door.,开门
+tr,zh,Çantam nerede?,Where is my bag?,我的包呢? 包呢? 包里有东西
+tr,zh,Tren saat 8'de kalkıyor.,The train is up to 8 hours.,列车最多可达8小时.
+tr,zh,Yardımına ihtiyacım var.,I need help.,我需要帮助。
+tr,zh,Burada bekle!,Wait here!,在这里等着!
+de,zh,Öffne die Tür nicht.,Do not open the door.,别开门
+de,zh,Wo ist meine Tasche?,Where is my bag?,我的包呢? 包呢? 包里有东西
+de,zh,Der Zug fährt um 8 Uhr ab.,The train leaves at 8 a.m.,火车8点出发
+de,zh,Ich brauche deine Hilfe.,I need your help.,我需要你的帮助。
+de,zh,Warte hier!,Wait here!,在这里等着!
+fr,zh,N'ouvre pas la porte.,Don't open the door.,不得开示.
+fr,zh,Où est mon sac ?,Where's my bag?,我的包呢? 包里有东西
+fr,zh,Le train part à 8 heures.,The train leaves at 8:00.,火车8点出发
+fr,zh,J'ai besoin de ton aide.,I need your help.,我需要你的帮助。
+fr,zh,Attends ici !,Wait here!,在这里等着!
+es,zh,No abras la puerta.,Don't open the door.,不得开示.
+es,zh,¿Dónde está mi bolso?,Where's my purse?,我的钱包呢?
+es,zh,El tren sale a las 8.,The train leaves at 8: 00.,火车8点00分出发
+es,zh,Necesito tu ayuda.,I need your help.,我需要你的帮助。
+es,zh,¡Espera aquí!,Wait here!,在这里等着!
+it,zh,Non aprire la porta.,Don't open the door.,不得开示.
+it,zh,Dov'è la mia borsa?,Where's my bag?,我的包呢? 包里有东西
+it,zh,Il treno parte alle 8.,The train leaves at 8:00.,火车8点出发
+it,zh,Ho bisogno del tuo aiuto.,I need your help.,我需要你的帮助。
+it,zh,Aspetta qui!,Wait here!,在这里等着!
+pt,zh,Não abra a porta.,Don't open the door.,不得开示.
+pt,zh,Onde está minha bolsa?,Where's my purse?,我的钱包呢?
+pt,zh,O trem sai às 8.,The train leaves at 8.,火车8点出发
+pt,zh,Preciso da sua ajuda.,I need your help.,我需要你的帮助。
+pt,zh,Espere aqui!,Wait here!,在这里等着!
+ru,zh,Не открывай дверь.,Don't open the door.,不得开示.
+ru,zh,Где моя сумка?,Where's my bag?,我的包呢? 包里有东西
+ru,zh,Поезд отправляется в 8 часов.,The train leaves at 8:00.,火车8点出发
+ru,zh,Мне нужна твоя помощь.,I need your help.,我需要你的帮助。
+ru,zh,Подожди здесь!,Wait here!,在这里等着!
+ja,zh,ドアを開けないで。,Don’t open the door.,不得开示.
+ja,zh,私のバッグはどこですか？,Where is my bag?,我的包呢? 包呢? 包里有东西
+ja,zh,電車は8時に出発します。,Trains depart at 8am.,火车8点出发
+ja,zh,あなたの助けが必要です。,Your help is required.,需要你的帮助
+ja,zh,ここで待って！,Contact Us,联系我们
+ko,zh,문을 열지 마세요.,Do not open the door.,别开门
+ko,zh,내 가방은 어디에 있나요?,Where is my bag?,我的包呢? 包呢? 包里有东西
+ko,zh,기차는 8시에 출발합니다.,The train departs at 8 o'clock.,火车8点开走.
+ko,zh,당신의 도움이 필요합니다.,You need your help.,你需要你的帮助。
+ko,zh,여기서 기다리세요!,Please wait here!,请在这里等!
+ar,zh,لا تفتح الباب.,Don't open the door.,不得开示.
+ar,zh,أين حقيبتي؟,Where's my bag?,我的包呢? 包里有东西
+ar,zh,يغادر القطار الساعة 8.,The train leaves at 8.,火车8点出发
+ar,zh,أحتاج إلى مساعدتك.,I need your help.,我需要你的帮助。
+ar,zh,انتظر هنا!,Wait here!,在这里等着!
+en,ar,Do not open the door.,,لا تفتح الباب
+en,ar,Where is my bag?,,أين حقيبتي؟
+en,ar,The train leaves at 8.,,القطار يغادر في الثامنة
+en,ar,I need your help.,,أحتاج مساعدتك
+en,ar,Wait here!,,انتظر هنا!
+tr,ar,Kapıyı açma.,Opening the door.,افتح الباب
+tr,ar,Çantam nerede?,Where is my bag?,أين حقيبتي؟
+tr,ar,Tren saat 8'de kalkıyor.,The train is up to 8 hours.,القطار يصل إلى 8 ساعات
+tr,ar,Yardımına ihtiyacım var.,I need help.,أحتاج إلى مساعدة
+tr,ar,Burada bekle!,Wait here!,انتظر هنا!
+de,ar,Öffne die Tür nicht.,Do not open the door.,لا تفتح الباب
+de,ar,Wo ist meine Tasche?,Where is my bag?,أين حقيبتي؟
+de,ar,Der Zug fährt um 8 Uhr ab.,The train leaves at 8 a.m.,القطار يغادر في الساعة الثامنة صباحاً
+de,ar,Ich brauche deine Hilfe.,I need your help.,أحتاج مساعدتك
+de,ar,Warte hier!,Wait here!,انتظر هنا!
+fr,ar,N'ouvre pas la porte.,Don't open the door.,لا تفتح الباب
+fr,ar,Où est mon sac ?,Where's my bag?,أين حقيبتي؟
+fr,ar,Le train part à 8 heures.,The train leaves at 8:00.,القطار يغادر في الثامنة
+fr,ar,J'ai besoin de ton aide.,I need your help.,أحتاج مساعدتك
+fr,ar,Attends ici !,Wait here!,انتظر هنا!
+es,ar,No abras la puerta.,Don't open the door.,لا تفتح الباب
+es,ar,¿Dónde está mi bolso?,Where's my purse?,أين محفظتي؟
+es,ar,El tren sale a las 8.,The train leaves at 8: 00.,القطار يغادر في الثامنة
+es,ar,Necesito tu ayuda.,I need your help.,أحتاج مساعدتك
+es,ar,¡Espera aquí!,Wait here!,انتظر هنا!
+it,ar,Non aprire la porta.,Don't open the door.,لا تفتح الباب
+it,ar,Dov'è la mia borsa?,Where's my bag?,أين حقيبتي؟
+it,ar,Il treno parte alle 8.,The train leaves at 8:00.,القطار يغادر في الثامنة
+it,ar,Ho bisogno del tuo aiuto.,I need your help.,أحتاج مساعدتك
+it,ar,Aspetta qui!,Wait here!,انتظر هنا!
+pt,ar,Não abra a porta.,Don't open the door.,لا تفتح الباب
+pt,ar,Onde está minha bolsa?,Where's my purse?,أين محفظتي؟
+pt,ar,O trem sai às 8.,The train leaves at 8.,القطار يغادر في الثامنة
+pt,ar,Preciso da sua ajuda.,I need your help.,أحتاج مساعدتك
+pt,ar,Espere aqui!,Wait here!,انتظر هنا!
+ru,ar,Не открывай дверь.,Don't open the door.,لا تفتح الباب
+ru,ar,Где моя сумка?,Where's my bag?,أين حقيبتي؟
+ru,ar,Поезд отправляется в 8 часов.,The train leaves at 8:00.,القطار يغادر في الثامنة
+ru,ar,Мне нужна твоя помощь.,I need your help.,أحتاج مساعدتك
+ru,ar,Подожди здесь!,Wait here!,انتظر هنا!
+ja,ar,ドアを開けないで。,Don’t open the door.,لا تفتح الباب
+ja,ar,私のバッグはどこですか？,Where is my bag?,أين حقيبتي؟
+ja,ar,電車は8時に出発します。,Trains depart at 8am.,القطارات تغادر في الثامنة صباحاً
+ja,ar,あなたの助けが必要です。,Your help is required.,مساعدتك مطلوبة
+ja,ar,ここで待って！,Contact Us,الاتصال بنا
+ko,ar,문을 열지 마세요.,Do not open the door.,لا تفتح الباب
+ko,ar,내 가방은 어디에 있나요?,Where is my bag?,أين حقيبتي؟
+ko,ar,기차는 8시에 출발합니다.,The train departs at 8 o'clock.,القطار سيغادر في الساعة الثامنة
+ko,ar,당신의 도움이 필요합니다.,You need your help.,أنت بحاجة لمساعدتك
+ko,ar,여기서 기다리세요!,Please wait here!,أرجوكم انتظروا هنا
+zh,ar,不要开门。,Don't open the door.,لا تفتح الباب
+zh,ar,我的包在哪里？,Where's my bag?,أين حقيبتي؟
+zh,ar,火车8点出发。,The train leaves at 8:00.,القطار يغادر في الثامنة
+zh,ar,我需要你的帮助。,I need your help.,أحتاج مساعدتك
+zh,ar,在这里等！,Wait here!,انتظر هنا!

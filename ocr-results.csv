@@ -1,0 +1,61 @@
+﻿Source,Match normalized,Input,Read,Confidence
+en,True,Do not open the door.,Do not open the door.,0.99
+en,True,Where is my bag?,Where is my bag?,0.97
+en,True,The train leaves at 8.,The train leaves at 8.,1.0
+en,True,I need your help.,I need your help.,1.0
+en,True,Wait here!,Wait here!,1.0
+tr,False,Kapıyı açma.,Kaplyl acma.,0.93
+tr,False,Çantam nerede?,Cantam nerede?,1.0
+tr,False,Tren saat 8'de kalkıyor.,Tren saat 8 de kalkiyor.,0.98
+tr,False,Yardımına ihtiyacım var.,Yardimina ihtiyacim var.,1.0
+tr,True,Burada bekle!,Burada bekle!,0.96
+de,False,Öffne die Tür nicht.,Offne die Tur nicht.,1.0
+de,True,Wo ist meine Tasche?,Wo ist meine Tasche?,1.0
+de,False,Der Zug fährt um 8 Uhr ab.,Der Zug fahrt um 8 Uhr ab.,0.99
+de,True,Ich brauche deine Hilfe.,Ich brauche deine Hilfe.,1.0
+de,True,Warte hier!,Warte hier!,1.0
+fr,True,N'ouvre pas la porte.,N ouvre pas la porte.,1.0
+fr,False,Où est mon sac ?,Ou est mon sac ?,0.96
+fr,False,Le train part à 8 heures.,Le train part a 8 heures.,0.97
+fr,True,J'ai besoin de ton aide.,J ai besoin de ton aide.,0.99
+fr,True,Attends ici !,Attends ici !,0.99
+es,True,No abras la puerta.,No abras la puerta.,0.99
+es,False,¿Dónde está mi bolso?,D6nde esta mi bolso?,0.99
+es,True,El tren sale a las 8.,El tren sale a las 8.,1.0
+es,True,Necesito tu ayuda.,Necesito tu ayuda.,0.99
+es,False,¡Espera aquí!,iEspera aqui!,0.91
+it,True,Non aprire la porta.,Non aprire la porta.,0.99
+it,False,Dov'è la mia borsa?,Dov e la mia borsa?,0.98
+it,True,Il treno parte alle 8.,Il treno parte alle 8.,0.95
+it,True,Ho bisogno del tuo aiuto.,Ho bisogno del tuo aiuto.,0.99
+it,True,Aspetta qui!,Aspetta qui!,1.0
+pt,False,Não abra a porta.,Nao abra a porta.,0.98
+pt,False,Onde está minha bolsa?,Onde esta minha bolsa?,0.98
+pt,False,O trem sai às 8.,O trem sai as 8.,1.0
+pt,True,Preciso da sua ajuda.,Preciso da sua ajuda.,1.0
+pt,True,Espere aqui!,Espere aqui!,0.97
+ru,False,Не открывай дверь.,He oTKpbIBa μBepb.,0.88
+ru,False,Где моя сумка?,Tne moa cymka?,0.88
+ru,False,Поезд отправляется в 8 часов.,"oe3, OTnpaBnAeTCA B 8 4acOB.",0.85
+ru,False,Мне нужна твоя помощь.,Mhe hyxha Tboa nomolb.,0.9
+ru,False,Подожди здесь!,onoxnn 3necb!,0.8
+ja,False,ドアを開けないで。,開,0.76
+ja,False,私のバッグはどこですか？,私の？,0.88
+ja,False,電車は8時に出発します。,電车8时出凳儿寸。,0.71
+ja,False,あなたの助けが必要です。,の助必要。,0.98
+ja,False,ここで待って！,待!,0.94
+ko,False,문을 열지 마세요.,是是  .,0.8
+ko,False,내 가방은 어디에 있나요?,H   aR?,0.54
+ko,False,기차는 8시에 출발합니다.,8,0.61
+ko,False,당신의 도움이 필요합니다.,,0
+ko,False,여기서 기다리세요!,A !,0.65
+zh,True,不要开门。,不要开门。,1.0
+zh,True,我的包在哪里？,我的包在哪里？,0.99
+zh,True,火车8点出发。,火车8点出发。,1.0
+zh,True,我需要你的帮助。,我需要你的帮助。,1.0
+zh,True,在这里等！,在这里等!,0.92
+ar,False,لا تفتح الباب.,.WI c y,0.63
+ar,False,أين حقيبتي؟,feui> ul,0.59
+ar,False,يغادر القطار الساعة 8.,".8 aclwI ,lel ke.",0.71
+ar,False,أحتاج إلى مساعدتك.,.Jclw  eli,0.72
+ar,False,انتظر هنا!,!l bwl,0.67

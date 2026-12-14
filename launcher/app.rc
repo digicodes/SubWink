@@ -1,0 +1,26 @@
+1 ICON "SubWink.ico"
+1 VERSIONINFO
+FILEVERSION 1,2,0,3
+PRODUCTVERSION 1,2,0,3
+FILEFLAGS 2
+FILEOS 0x40004
+FILETYPE 1
+BEGIN
+ BLOCK "StringFileInfo"
+ BEGIN
+  BLOCK "040904B0"
+  BEGIN
+   VALUE "FileDescription", "SubWink Desktop Launcher\0"
+   VALUE "ProductName", "SubWink\0"
+   VALUE "ProductVersion", "1.2.0b3\0"
+   VALUE "FileVersion", "1.2.0b3\0"
+   VALUE "CompanyName", "DigiCodes\0"
+   VALUE "OriginalFilename", "SubWink.exe\0"
+   VALUE "LegalCopyright", "GPL-3.0-only. See app/NOTICE.txt\0"
+  END
+ END
+ BLOCK "VarFileInfo"
+ BEGIN
+  VALUE "Translation", 0x409, 1200
+ END
+END

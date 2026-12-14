@@ -1,0 +1,71 @@
+SubWink 1.2.0b3 - GPL edition, 2026-12-14
+DigiCodes modified the launcher documentation, licensing information and
+main.py to display license terms with --license. See LICENSE for the full
+GNU General Public License version 3 only (GPL-3.0-only).
+This edition as a whole is distributed under that license, without warranty
+to the extent permitted by law. The original EkranCeviri code retains its
+MIT permissions and notice in NOTICE-MIT.txt. Existing MIT grants remain
+in force. Third-party packages and models retain their own licenses.
+
+2026-12-14: DigiCodes added a bounded session cache, tests and a cache hit
+indicator and updated main.py, packaging, launcher labels and documentation.
+
+2026-12-14: DigiCodes added the Motion OCR mode, caption tracking, latency
+display and offline tests. Updated main.py, recognition.py, vision.py,
+pyproject.toml, Start.bat and README.md. Motion filtering was implemented
+independently. No third-party source files or model weights were added.
+
+2026-12-14: DigiCodes moved the overlay into overlay.py and added automatic caption fitting, layout tests and documentation.
+
+2026-12-14: DigiCodes revised session controls, OCR grouping, colour handling,
+caption stability and EN-TR output checks in main.py, motion.py, vision.py,
+recognition.py and local_engine.py. Added tests/test_beta3.py and updated
+documentation, version and launcher.
+
+2026-12-14: DigiCodes optimized frame conversion, exact reuse and motion
+filtering in main.py, recognition.py and motion.py. Added performance
+regression tests in tests/test_motion.py. Beta 3 performance patch.
+
+2026-12-14: DigiCodes added the Windows launcher and its build sources,
+a bilingual About page and local notices. Updated main.py, Start.bat,
+documentation and tests for this private Beta 3 packaging trial.
+The launcher icon is a rendering of app/mascot.svg from the MIT edition.
+The original MIT terms are in NOTICE-MIT.txt. See DEPENDENCIES.md for
+external software. Support is voluntary and confers no additional rights.
+
+2026-12-14 DigiCodes adapted textproc.py, pipeline.py and engines/google.py, engines/deepl.py from https://github.com/bnsware/SubLens (subtitle_tools.py, providers.py). Added engine selection, OCR cleanup and context handling.
+
+MIT License
+
+Copyright (c) 2026 bnsware
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+2026-12-14 DigiCodes: revised providers.py, main.py and recognition.py for English OCR cleanup, Turkish dialogue, stale caption timing and repeated lines. Added regression tests.
+
+2026-12-14 DigiCodes updated motion.py, vision.py, recognition.py and main.py
+for bounded detector scaling, yellow outline extraction, recovery of incomplete
+reads, filtering of isolated corner marks and spaced two-line captions.
+Added tests/test_reading.py and updated Turkish test and installation notes.
+
+2026-12-14 DigiCodes latency changes in main.py, motion.py, recognition.py,
+caption_cache.py and local_engine.py. Added local replay, stale retry
+cancellation, OCR routing by stroke contrast and batched fallback.
+Updated tests/test_providers.py, tests/test_latency.py and Turkish notes.
+2026-12-14 DigiCodes changed the version label in main.py and pyproject.toml for public beta packaging.

@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "subwink"
+version = "1.2.0b3"
+description = "A transparent OCR subtitle translation overlay for desktop apps and games"
+readme = "README.md"
+requires-python = ">=3.10,<3.13"
+license = { file = "LICENSE" }
+dependencies = [
+  "requests>=2.32,<3",
+  "opencv-python>=4.8,<5",
+  "ctranslate2>=4,<5",
+  "PySide6>=6.7,<7",
+  "mss>=9.0,<11",
+  "numpy>=1.26,<3",
+  "Pillow>=10,<12",
+  "rapidocr-onnxruntime>=1.4,<2",
+  "argostranslate>=1.11,<2",
+  "langdetect>=1.0.9,<2",
+]
+
+[project.optional-dependencies]
+windows-ocr = ["winrt-Windows.Foundation>=3.0,<4", "winrt-Windows.Foundation.Collections>=3.0,<4", "winrt-Windows.Globalization>=3.0,<4", "winrt-Windows.Graphics.Imaging>=3.0,<4", "winrt-Windows.Media.Ocr>=3.0,<4", "winrt-Windows.Storage.Streams>=3.0,<4"]
+
+[tool.setuptools]
+py-modules = ["providers", "subtitle_tools", "overlay", "motion", "caption_cache", "main", "vision", "local_engine", "recognition", "desktop"]
